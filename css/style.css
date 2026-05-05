@@ -18,3 +18,6 @@ body {
   letter-spacing: 4px;
   word-spacing: 5px;
 }
+.navbar-dark-new{
+    background-color: rgba(0, 0, 0, 0.95)
+}
