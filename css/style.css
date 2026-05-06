@@ -9,6 +9,8 @@
 }
 
 body {
+  display: flex;
+  flex-direction: column;
   font-family: "Montserrat", sans-serif;
 }
 
@@ -25,4 +27,8 @@ body {
     background: var(--velvet-gradient);
     background-clip: text;
     -webkit-text-fill-color: transparent;
+}
+.elnewsletter{
+  text-align: center;
+  font-size: 1.8rem;
 }
