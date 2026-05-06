@@ -32,3 +32,14 @@ body {
   text-align: center;
   font-size: 1.8rem;
 }
+.paddingsimbolos{
+    display: flex !important;
+    justify-content: center;
+    align-self: center;
+    gap: 20px;
+    color: var(--accent-color);
+}
+.seguinos{
+  text-align: center;
+  font-size: 1.2rem;
+}
