@@ -47,3 +47,15 @@ main{
   text-align: center;
   font-size: 1.2rem;
 }
+
+/* Carousel principal */
+#carouselMovies{
+  height: 80vh;
+}
+.img-banner{
+  height: 80vh;
+  object-fit: cover;
+}
+.carousel-control-prev-icon,.carousel-control-next-icon{
+  filter: invert(1);
+}
